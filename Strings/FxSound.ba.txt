@@ -1,9 +1,6 @@
 language: Bosnian
 countries: ba
 
-language: Bosnian
-countries: ba
-
 "Oops! There\'s an issue with your playback device settings.\r\nBefore we can get started, please go through the " = "Oops! Postoji problem sa postavkama vašeg uređaja za reprodukciju.\r\nPrije nego što možemo započeti, prođite kroz "
 "troubleshooting steps here." = "koraci za riješavanje problema."
 " if you\'re still having problems." = " ako i dalje imate problema."
