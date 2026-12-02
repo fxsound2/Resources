@@ -62,7 +62,7 @@ countries: ba
 "Preset files not found in the selected folder." = "Profili nisu pronađeni u odabranom folderu."
 "Settings" = "Podešavanja"
 "Donate" = "Donacija"
-"General" = "Opšte\nOpcije"
+"General" = "Opšte"
 "Help" = "Pomoć"
 "General Preferences" = "Opšta Podešavanja"
 "Launch on system startup" = "Pokreni zajedno sa sistemom"
