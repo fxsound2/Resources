@@ -1,6 +1,9 @@
 language: Bosnian
 countries: ba
 
+language: Bosnian
+countries: ba
+
 "Oops! There\'s an issue with your playback device settings.\r\nBefore we can get started, please go through the " = "Oops! Postoji problem sa postavkama vašeg uređaja za reprodukciju.\r\nPrije nego što možemo započeti, prođite kroz "
 "troubleshooting steps here." = "koraci za riješavanje problema."
 " if you\'re still having problems." = " ako i dalje imate problema."
@@ -62,7 +65,7 @@ countries: ba
 "Preset files not found in the selected folder." = "Profili nisu pronađeni u odabranom folderu."
 "Settings" = "Podešavanja"
 "Donate" = "Donacija"
-"General" = "Opšte\nOpcije"
+"General" = "Opšte"
 "Help" = "Pomoć"
 "General Preferences" = "Opšta Podešavanja"
 "Launch on system startup" = "Pokreni zajedno sa sistemom"
