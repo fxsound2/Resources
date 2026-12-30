@@ -117,7 +117,7 @@ countries: sl
 "Audio" = "Zvok"
 "Normalize Volume" = "Normaliziraj glasnost"
 "Changes to your preset are not saved.\r\nDo you want to save?" = "Spremembe prednastavitve niso shranjene.\r\nŽelite shraniti?"
-"Save Preset" = "Save prednastavitev
+"Save Preset" = "Shrani prednastavitev"
 "Save" = "Shrani"
 "Cancel" = "Prekliči"
 "Equalizer:" = "Izenačevalnik:"
@@ -157,6 +157,7 @@ countries: sl
 "Folder" = "Mapa"
 "Go to parent folder" = "Pojdi v nadrejeno mapo"
 "Output Device Preference" = "Nastavitev izhodne naprave"
+"Select preset" = "Izberite prednastavitev"
 "Move up" = "Premakni gor"
 "Move down" = "Premakni dol"
 "Remove" = "Odstrani"
