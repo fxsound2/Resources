@@ -2,7 +2,7 @@ language: Chinese (Traditional)
 countries: Taiwan
 "Oops! There\'s an issue with your playback device settings.\r\nBefore we can get started, please go through the " = "哎呀！您的播放裝置設定有問題。\r\n在開始之前，請先瀏覽"
 "troubleshooting steps here." = "故障排除步驟。"
-"if you\'re still having problems." = "如果您仍然遇到問題。"
+" if you\'re still having problems." = "如果您仍然遇到問題。"
 "Contact us" = "與我們聯絡"
 "Error in system audio configuration. Unable to run FxSound" = "系統音訊設定錯誤。無法執行 FxSound"
 "OK" = "確定"
@@ -99,7 +99,7 @@ countries: Taiwan
 "Rename Preset" = "重新命名預設"
 "Delete Preset" = "刪除預設"
 "Download Bonus Presets" = "下載 Bonus 預設"
-"FxSound is unable to play processed audio through the selected output device.\r\nAnother application could be using it in exclusive mode or the device could be\r\ndisconnected. To disable exclusive mode follow these" = "FxSound 無法透過選取的輸出裝置播放已處理過的音訊。\r\n另一個應用程式可能在獨佔模式下使用它，或者該裝置可能\r\n已中斷連線。若要停用獨佔模式，請依照下列步驟操作"
+"FxSound is unable to play processed audio through the selected output device.\r\nAnother application could be using it in exclusive mode or the device could be\r\ndisconnected. To disable exclusive mode follow these " = "FxSound 無法透過選取的輸出裝置播放已處理過的音訊。\r\n另一個應用程式可能在獨佔模式下使用它，或者該裝置可能\r\n已中斷連線。若要停用獨佔模式，請依照下列步驟操作"
 "steps." = "步驟。"
 "Click here to save new presets, overwrite old ones, or reset your settings." = "單擊此處儲存新預設、覆蓋舊預設或重置您的設定。"
 "Settings file not found!" = "找不到設定檔案！"
